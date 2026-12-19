@@ -22,12 +22,13 @@ I like problems where a cheap sensor or a careful dataset changes what people ca
 
 - **[georgia-algorithmic-framing](https://github.com/shaunakbuche/georgia-algorithmic-framing)** · reproducible Python pipeline studying political ad content and county election outcomes in Georgia, 2018–2024. Topic models, sentiment, two-way fixed effects, tests.
 - **[belonging-map](https://github.com/shaunakbuche/belonging-map)** · Python toolkit for "place a pin" school-climate surveys: zone rates, bootstrap-tested group gaps and small-cell suppression. Runs on synthetic data.
+- **Genes in Space 2026** · designed an ISS experiment measuring radiation damage to ancient viral DNA (HERV-K) by long-amplicon qPCR, with a damage index derived from Poisson lesion statistics. Reviewed by Georgia Tech faculty.
 - **[ASCEND](https://ascendlearningguide.info/)** · a free disability anti-stigma curriculum I founded, used in 12 school districts, with a field-verified map of how 100 countries name disability.
 
 ## Awards and experience (CS and business)
 
-- **[Conrad Challenge](https://www.conradchallenge.org/)** · Power Pitch winner, Health & Nutrition category, with Vigil
-- **[Diamond Challenge](https://diamondchallenge.org/)** · Gore Innovation Prize, with Vigil
+- **[Conrad Challenge](https://www.conradchallenge.org/)** · Power Pitch winner, Health & Nutrition category (top 2 of 1,500+ projects), with Vigil
+- **[Diamond Challenge](https://diamondchallenge.org/)** · Gore Innovation Excellence Prize (top 2 of 900+ teams), with Vigil
 - **AI4BioSig 2026 (IEEE BIBM workshop)** · peer-reviewed paper accepted, on the Vigil vital-sign monitoring headband, with the Vigil team
 - **[Coca-Cola Scholars Program](https://www.coca-colascholarsfoundation.org/)** · Semifinalist, 2027
 - **[Vigil Systems](https://vigilhealth.us/)** · co-founder and CEO of a medtech startup building a vital-sign monitoring headband ([headband PCB](https://github.com/shaunakbuche/vigil-headband), [dashboard](https://github.com/shaunakbuche/vigil-dashboard))
