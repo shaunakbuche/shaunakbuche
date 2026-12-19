@@ -23,6 +23,15 @@ I like problems where a cheap sensor or a careful dataset changes what people ca
 - **[georgia-algorithmic-framing](https://github.com/shaunakbuche/georgia-algorithmic-framing)** · reproducible Python pipeline studying political ad content and county election outcomes in Georgia, 2018–2024. Topic models, sentiment, two-way fixed effects, tests.
 - **ASCEND** · a free disability anti-stigma curriculum I founded, used in 12 school districts, with a field-verified map of how 100 countries name disability.
 
+## Awards and experience (CS and business)
+
+- **[Conrad Challenge](https://www.conradchallenge.org/)** · Power Pitch winner, Health & Nutrition category, with Vigil
+- **[Diamond Challenge](https://diamondchallenge.org/)** · Gore Innovation Prize, with Vigil
+- **[Peek Vision](https://peekvision.org/)** · built a digital version of the School Eye Health Rapid Assessment as a paid developer
+- **[DECA](https://www.deca.org/)** · operations manager of a Gold-level school-based enterprise; ICDC qualifier
+- **Vigil Systems** · co-founder and CEO of a medtech startup building a vital-sign monitoring headband
+- **FANG** · co-founder; hardware, firmware and simulation for an aviation fuel tester ([project site](https://shaunakbuche.github.io/fang/))
+
 ## Writing
 
 - [Bringing a Memory to Capitol Hill](https://www.principals.org/2026/12/11/bringing-a-memory-to-capitol-hill/) · National Principals Association, 2026
