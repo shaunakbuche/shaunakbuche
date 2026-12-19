@@ -28,6 +28,7 @@ I like problems where a cheap sensor or a careful dataset changes what people ca
 
 - **[Conrad Challenge](https://www.conradchallenge.org/)** · Power Pitch winner, Health & Nutrition category, with Vigil
 - **[Diamond Challenge](https://diamondchallenge.org/)** · Gore Innovation Prize, with Vigil
+- **AI4BioSig 2026 (IEEE BIBM workshop)** · peer-reviewed paper accepted, on the Vigil vital-sign monitoring headband, with the Vigil team
 - **[Coca-Cola Scholars Program](https://www.coca-colascholarsfoundation.org/)** · Semifinalist, 2027
 - **[Vigil Systems](https://vigilhealth.us/)** · co-founder and CEO of a medtech startup building a vital-sign monitoring headband ([headband PCB](https://github.com/shaunakbuche/vigil-headband), [dashboard](https://github.com/shaunakbuche/vigil-dashboard))
 - **FANG** · co-founder; hardware, firmware and simulation for an aviation fuel tester ([repo](https://github.com/shaunakbuche/fang), [project site](https://shaunakbuche.github.io/fang/))
