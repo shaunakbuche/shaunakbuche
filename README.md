@@ -1,16 +1,34 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Shaunak 👋</h1>
 
-<!--
-**shaunakbuche/shaunakbuche** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"><b>Building hardware and data tools for health, aviation safety and disability-inclusive schools</b></p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="mailto:shaunak.buche@gmail.com"><img src="https://img.shields.io/badge/Email-shaunak.buche%40gmail.com-informational?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I like problems where a cheap sensor or a careful dataset changes what people can see. Right now that means a fuel-testing cup for small aircraft and research on how students experience school.
+
+## What I'm doing right now
+
+- **[FANG](https://github.com/shaunakbuche/fang)** · a pilot's fuel cup that checks for water and microbial growth in 60 seconds. ESP32-S3 firmware (host tests passing), a KiCad board with 0 DRC violations, a parametric CAD model and seven simulations. Bench tests are next. [Site](https://shaunakbuche.github.io/fang/)
+- **School-climate research** · with a Harvard Graduate School of Education research team, mapping where students say they do and don't feel they belong, and turning it into briefs for principals.
+
+## Health tech
+
+- **[Vigil dashboard](https://github.com/shaunakbuche/vigil-dashboard)** · live vital-sign dashboard over Web Bluetooth. Next.js, TypeScript, nRF52840 firmware.
+- **[VIGIL Headband v1.0](https://github.com/shaunakbuche/VIGIL_Headband_v1.0)** · 2-layer flex PCB for a continuous-monitoring headband. Built with the Vigil Systems founding team, where I'm a co-founder and CEO.
+
+## Research and policy
+
+- **[georgia-algorithmic-framing](https://github.com/shaunakbuche/georgia-algorithmic-framing)** · reproducible Python pipeline studying political ad content and county election outcomes in Georgia, 2018–2024. Topic models, sentiment, two-way fixed effects, tests.
+- **ASCEND** · a free disability anti-stigma curriculum I founded, used in 12 school districts, with a field-verified map of how 100 countries name disability.
+
+## Writing
+
+- [Bringing a Memory to Capitol Hill](https://www.principals.org/2026/12/11/bringing-a-memory-to-capitol-hill/) · National Principals Association, 2026
+
+## Tools
+
+C · Python · TypeScript · KiCad · CadQuery · ESP-IDF · Next.js
+
+📫 shaunak.buche@gmail.com
