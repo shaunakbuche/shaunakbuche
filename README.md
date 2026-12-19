@@ -21,6 +21,7 @@ I like problems where a cheap sensor or a careful dataset changes what people ca
 ## Research and policy
 
 - **[georgia-algorithmic-framing](https://github.com/shaunakbuche/georgia-algorithmic-framing)** · reproducible Python pipeline studying political ad content and county election outcomes in Georgia, 2018–2024. Topic models, sentiment, two-way fixed effects, tests.
+- **[belonging-map](https://github.com/shaunakbuche/belonging-map)** · Python toolkit for "place a pin" school-climate surveys: zone rates, bootstrap-tested group gaps and small-cell suppression. Runs on synthetic data.
 - **[ASCEND](https://ascendlearningguide.info/)** · a free disability anti-stigma curriculum I founded, used in 12 school districts, with a field-verified map of how 100 countries name disability.
 
 ## Awards and experience (CS and business)
