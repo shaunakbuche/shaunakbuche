@@ -16,7 +16,7 @@ I like problems where a cheap sensor or a careful dataset changes what people ca
 ## Health tech
 
 - **[Vigil dashboard](https://github.com/shaunakbuche/vigil-dashboard)** · live vital-sign dashboard over Web Bluetooth. Next.js, TypeScript, nRF52840 firmware.
-- **[VIGIL Headband v1.0](https://github.com/shaunakbuche/VIGIL_Headband_v1.0)** · 2-layer flex PCB for a continuous-monitoring headband. Built with the Vigil Systems founding team, where I'm a co-founder and CEO.
+- **[VIGIL Headband](https://github.com/shaunakbuche/vigil-headband)** · 2-layer flex PCB for a continuous-monitoring headband, with KiCad source, BOM and a soldering guide. Built with the Vigil Systems founding team, where I'm a co-founder and CEO.
 
 ## Research and policy
 
@@ -28,7 +28,7 @@ I like problems where a cheap sensor or a careful dataset changes what people ca
 - **[Conrad Challenge](https://www.conradchallenge.org/)** · Power Pitch winner, Health & Nutrition category, with Vigil
 - **[Diamond Challenge](https://diamondchallenge.org/)** · Gore Innovation Prize, with Vigil
 - **[Coca-Cola Scholars Program](https://www.coca-colascholarsfoundation.org/)** · Semifinalist, 2027
-- **[Vigil Systems](https://vigilhealth.us/)** · co-founder and CEO of a medtech startup building a vital-sign monitoring headband ([headband PCB](https://github.com/shaunakbuche/VIGIL_Headband_v1.0), [dashboard](https://github.com/shaunakbuche/vigil-dashboard))
+- **[Vigil Systems](https://vigilhealth.us/)** · co-founder and CEO of a medtech startup building a vital-sign monitoring headband ([headband PCB](https://github.com/shaunakbuche/vigil-headband), [dashboard](https://github.com/shaunakbuche/vigil-dashboard))
 - **FANG** · co-founder; hardware, firmware and simulation for an aviation fuel tester ([repo](https://github.com/shaunakbuche/fang), [project site](https://shaunakbuche.github.io/fang/))
 
 ## Tools
