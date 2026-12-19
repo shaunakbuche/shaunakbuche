@@ -31,10 +31,6 @@ I like problems where a cheap sensor or a careful dataset changes what people ca
 - **[Vigil Systems](https://vigilhealth.us/)** · co-founder and CEO of a medtech startup building a vital-sign monitoring headband ([headband PCB](https://github.com/shaunakbuche/VIGIL_Headband_v1.0), [dashboard](https://github.com/shaunakbuche/vigil-dashboard))
 - **FANG** · co-founder; hardware, firmware and simulation for an aviation fuel tester ([repo](https://github.com/shaunakbuche/fang), [project site](https://shaunakbuche.github.io/fang/))
 
-## Writing
-
-- [Bringing a Memory to Capitol Hill](https://www.principals.org/2026/12/11/bringing-a-memory-to-capitol-hill/) · National Principals Association, 2026
-
 ## Tools
 
 C · Python · TypeScript · KiCad · CadQuery · ESP-IDF · Next.js
