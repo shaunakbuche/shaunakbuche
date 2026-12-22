@@ -49,7 +49,7 @@ I like problems where a cheap sensor or a careful dataset changes what people ca
 
 </details>
 
-## Awards and experience (CS and business)
+## Awards and experience 
 
 - **[Conrad Challenge](https://www.conradchallenge.org/)** · Power Pitch winner, Health & Nutrition category (top 2 of 1,500+ projects), with Vigil
 - **[Diamond Challenge](https://diamondchallenge.org/)** · Gore Innovation Excellence Prize (top 2 of 900+ teams), with Vigil
