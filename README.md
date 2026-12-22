@@ -25,7 +25,7 @@
 
 ## Awards and experience 
 
-- **[Conrad Challenge](https://www.conradchallenge.org/)** · Power Pitch winner, Health & Nutrition category (top 2 of 1,500+ projects), with Vigil
+- **[Conrad Challenge](https://conrad.spacecenter.org/)** · Power Pitch winner, Health & Nutrition category (top 2 of 1,500+ projects), with Vigil
 - **[Diamond Challenge](https://diamondchallenge.org/)** · Gore Innovation Excellence Prize (top 2 of 900+ teams), with Vigil
 - **AI4BioSig 2026 (IEEE BIBM workshop)** · peer-reviewed paper accepted, on the Vigil vital-sign monitoring headband, with the Vigil team
 - **[Coca-Cola Scholars Program](https://www.coca-colascholarsfoundation.org/)** · Semifinalist, 2027
