@@ -1,32 +1,4 @@
-<p align="center">
-  <img src="assets/header.avif" width="99%" alt="Hi, I'm Shaunak. I build sensors for planes and people. Building FANG, a fuel-testing cup for small aircraft. Running Vigil Systems, a vital-sign headband, as co-founder and CEO. Mapping where students feel they belong, and where they don't.">
-</p>
-
-<p align="center">
-  <a href="mailto:shaunak.buche@gmail.com"><img src="assets/email.png" width="32%" alt="Email shaunak.buche@gmail.com"></a>
-  <a href="https://www.linkedin.com/in/shaunak-buche"><img src="assets/linkedin.png" width="32%" alt="LinkedIn: Shaunak Buche"></a>
-  <a href="https://www.instagram.com/shaunakbuche/"><img src="assets/instagram.png" width="32%" alt="Instagram: @shaunakbuche"></a>
-</p>
-
-<p align="center">
-  <img src="assets/projects.avif" width="99%" alt="Projects">
-</p>
-
-<p align="center">
-  <a href="https://github.com/shaunakbuche/fang"><img src="assets/fang.avif" width="99%" alt="FANG: a pilot's fuel cup that checks for water and microbial growth in 60 seconds, drawn from its CAD parts"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/shaunakbuche/vigil-headband"><img src="assets/vigil-headband.avif" width="49%" alt="VIGIL Headband: 2-layer flex PCB for a continuous-monitoring headband"></a>
-  <a href="https://github.com/shaunakbuche/vigil-dashboard"><img src="assets/vigil-dashboard.avif" width="49%" alt="Vigil dashboard: live vital-sign dashboard over Web Bluetooth"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/shaunakbuche/belonging-map"><img src="assets/belonging-map.avif" width="49%" alt="belonging-map: Python toolkit for place-a-pin school-climate surveys, shown with synthetic pins"></a>
-  <a href="https://github.com/shaunakbuche/georgia-algorithmic-framing"><img src="assets/georgia-framing.avif" width="49%" alt="georgia-algorithmic-framing: political ad content and county election outcomes in Georgia"></a>
-</p>
-<p align="center">
-  <a href="https://ascendlearningguide.info/"><img src="assets/ascend.avif" width="49%" alt="ASCEND: a free disability anti-stigma curriculum, showing words for disability from its language map"></a>
-  <img src="assets/school-climate.avif" width="49%" alt="School-climate research: mapping where students say they do and don't feel they belong">
-</p>
+<p><img src="assets/name.webp" width="100%" align="top" alt="Shaunak. Sensors for planes and people."><a href="mailto:shaunak.buche@gmail.com"><img src="assets/email.webp" width="33.3%" align="top" alt="Email"></a><a href="https://www.linkedin.com/in/shaunak-buche"><img src="assets/linkedin.webp" width="33.3%" align="top" alt="LinkedIn"></a><a href="https://www.instagram.com/shaunakbuche/"><img src="assets/instagram.webp" width="33.3%" align="top" alt="Instagram"></a><a href="https://github.com/shaunakbuche/fang"><img src="assets/fang.webp" width="100%" align="top" alt="FANG: a fuel cup that checks for water and microbial growth in 60 seconds"></a><a href="https://github.com/shaunakbuche/vigil-headband"><img src="assets/vigil-headband.webp" width="50%" align="top" alt="VIGIL Headband: a flex circuit board for a continuous-monitoring headband"></a><a href="https://github.com/shaunakbuche/vigil-dashboard"><img src="assets/vigil-dashboard.webp" width="50%" align="top" alt="Vigil Dashboard: live vital signs over Web Bluetooth"></a><a href="https://github.com/shaunakbuche/belonging-map"><img src="assets/belonging-map.webp" width="50%" align="top" alt="belonging-map: place-a-pin school surveys, shown with synthetic pins"></a><a href="https://github.com/shaunakbuche/georgia-algorithmic-framing"><img src="assets/georgia-framing.webp" width="50%" align="top" alt="Algorithmic framing in Georgia political ads"></a><a href="https://ascendlearningguide.info/"><img src="assets/ascend.webp" width="50%" align="top" alt="ASCEND: a free disability anti-stigma curriculum"></a><img src="assets/school-climate.webp" width="50%" align="top" alt="School-climate research"></p>
 
 <details>
 <summary><b>Project details and links</b></summary>
