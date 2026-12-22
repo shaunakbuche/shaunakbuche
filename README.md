@@ -1,14 +1,16 @@
-<h1 align="center">Hi, I'm Shaunak 👋</h1>
-
-<p align="center"><b>Building hardware and data tools for health, aviation safety and disability-inclusive schools</b></p>
-
 <p align="center">
-  <a href="mailto:shaunak.buche@gmail.com"><img src="https://img.shields.io/badge/Email-shaunak.buche%40gmail.com-informational?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="assets/header.avif" width="99%" alt="Hi, I'm Shaunak. I build sensors for planes and people. Building FANG, a fuel-testing cup for small aircraft. Running Vigil Systems, a vital-sign headband, as co-founder and CEO. Mapping where students feel they belong, and where they don't.">
 </p>
 
-I like problems where a cheap sensor or a careful dataset changes what people can see. Right now that means a fuel-testing cup for small aircraft and research on how students experience school.
+<p align="center">
+  <a href="mailto:shaunak.buche@gmail.com"><img src="assets/email.png" width="32%" alt="Email shaunak.buche@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/shaunak-buche"><img src="assets/linkedin.png" width="32%" alt="LinkedIn: Shaunak Buche"></a>
+  <a href="https://www.instagram.com/shaunakbuche/"><img src="assets/instagram.png" width="32%" alt="Instagram: @shaunakbuche"></a>
+</p>
 
-## Projects
+<p align="center">
+  <img src="assets/projects.avif" width="99%" alt="Projects">
+</p>
 
 <p align="center">
   <a href="https://github.com/shaunakbuche/fang"><img src="assets/fang.avif" width="99%" alt="FANG: a pilot's fuel cup that checks for water and microbial growth in 60 seconds, drawn from its CAD parts"></a>
